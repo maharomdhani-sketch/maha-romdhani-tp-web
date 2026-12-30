@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV / Portfolio | Maha Romdhane</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar" aria-label="Navigation principale">
+    <a class="brand" href="../">← Accueil TP</a>
+    <ul class="nav-links">
+      <li><a href="#presentation">Présentation</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#experiences">Expériences</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button type="button" id="theme-toggle" class="btn-outline" aria-label="Changer le thème">Mode sombre</button>
+  </nav>
+
+  <header id="presentation" class="hero">
+    <img src="images/avatar.svg" alt="Portrait de Maha Romdhane" class="avatar" width="140" height="140">
+    <div>
+      <h1>Maha Romdhane</h1>
+      <p class="subtitle">Étudiante en L2 Business Intelligence (BI) — ESEN La Manouba</p>
+      <p class="bio">Passionnée par l’analyse de données, le développement web et les systèmes d’information. Je conçois des interfaces claires, accessibles et orientées utilisateur.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="formation" class="section">
+      <h2>Formation</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Licence 2 en Business Intelligence</h3>
+          <p class="meta">ESEN La Manouba | 2026 – 2027</p>
+          <p>Programmation web, bases de données relationnelles, statistique, UML et algorithmique.</p>
+        </article>
+        <article class="card">
+          <h3>Baccalauréat</h3>
+          <p class="meta">Lycée secondaire | 2024 – 2025</p>
+          <p>Bases solides en mathématiques, informatique et gestion.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiences" class="section">
+      <h2>Expériences &amp; Stages</h2>
+      <article class="card">
+        <h3>Projets académiques de développement web</h3>
+        <p class="meta">ESEN La Manouba | 2026 – 2027</p>
+        <p>Réalisation d’un portail de 5 mini-projets en HTML5, CSS3 et JavaScript pur avec déploiement GitHub Pages.</p>
+      </article>
+    </section>
+
+    <section id="competences" class="section">
+      <h2>Compétences</h2>
+      <div class="skills">
+        <div class="skill">
+          <div class="skill-label"><span>HTML5 / Sémantique</span><span>90%</span></div>
+          <div class="bar"><div class="fill" data-level="90"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>CSS3 (Flexbox, Grid, Responsive)</span><span>85%</span></div>
+          <div class="bar"><div class="fill" data-level="85"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>JavaScript (DOM, localStorage)</span><span>80%</span></div>
+          <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>SQL &amp; Modélisation BI</span><span>75%</span></div>
+          <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="section">
+      <h2>Projets réalisés</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3><a href="../restaurant/">Site de restaurant</a></h3>
+          <p>Vitrine responsive avec menu hamburger et réservation validée.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../todo-list/">To-Do List</a></h3>
+          <p>Gestion de tâches persistante via localStorage avec filtres.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../convertisseur/">Convertisseur</a></h3>
+          <p>Unités (longueur, masse, température) et devises (TND, EUR, USD).</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contact-form" class="card form" novalidate>
+        <div class="field">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+        </div>
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required placeholder="exemple@domaine.tn">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Votre message..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Envoyer</button>
+        <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Retour en haut">↑</button>
+
+  <footer class="footer">
+    <p>© 2026 Maha Romdhane — ESEN La Manouba.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

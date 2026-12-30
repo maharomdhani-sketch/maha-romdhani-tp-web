@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="100" fill="#EDE4D3"/>
+  <circle cx="100" cy="78" r="34" fill="#6E5320"/>
+  <path d="M40 175c0-34 26-58 60-58s60 24 60 58" fill="#C9A96E"/>
+  <text x="100" y="90" font-family="Georgia, serif" font-size="30" fill="#FAF7F2" text-anchor="middle">MR</text>
+</svg>
